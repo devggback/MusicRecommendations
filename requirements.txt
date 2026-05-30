@@ -5,4 +5,3 @@ tiktoken
 python-dotenv
 bs4
 langchain_community
-urllib
